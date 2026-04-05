@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ascension: Divided - Card Database</title>
+    <link rel="icon" type="image/png" href="/images/rune.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Gelasio:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles/main.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="site-name">
+          <h1>Ascension: Divided</h1>
+          <p class="eyebrow">A Fan Expansion by Júlia Alberto</p>
+        </div>
+        <div class="stats" id="stats"></div>
+      </header>
+
+      <main class="layout">
+        <aside class="sidebar">
+          <div class="panel controls controls--compact">
+            <label class="search-field search-field--inline">
+              <span>Search</span>
+              <input
+                id="searchInput"
+                type="search"
+                placeholder="Name, rules text, keyword..."
+              />
+            </label>
+
+            <label>
+              <span>Faction</span>
+              <select id="factionFilter">
+                <option value="all">All</option>
+              </select>
+            </label>
+
+            <label>
+              <span>Type</span>
+              <select id="typeFilter">
+                <option value="all">All</option>
+              </select>
+            </label>
+          </div>
+
+          <section class="panel card-list-panel">
+            <div class="panel-heading">
+              <h2>Cards</h2>
+              <span id="resultsCount">0 results</span>
+            </div>
+            <div class="card-list" id="cardList"></div>
+          </section>
+        </aside>
+
+        <section class="panel details-panel" id="detailsPanel">
+          <div class="empty-state">
+            <p>Select a card to view its details.</p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>
+          <b>Ascension</b> is a game by
+          <a href="https://stoneblade.com/" target="_blank" rel="noreferrer"
+            >Stone Blade Entertainment</a
+          >. All rights reserved to its respective owners.
+        </p>
+        <p>
+          Made with 💖 by
+          <a href="https://eusoujulia.com.br" target="_blank" rel="noreferrer"
+            >Júlia Alberto</a
+          >
+          🏳️‍⚧️
+        </p>
+      </footer>
+    </div>
+
+    <div class="sheet-backdrop" id="sheetBackdrop" hidden></div>
+    <section
+      class="card-sheet"
+      id="cardSheet"
+      aria-hidden="true"
+      aria-labelledby="cardSheetTitle"
+      role="dialog"
+    >
+      <div class="card-sheet__handle" aria-hidden="true"></div>
+      <div class="card-sheet__header">
+        <h2 id="cardSheetTitle">Card Details</h2>
+        <button
+          class="card-sheet__close"
+          id="sheetCloseButton"
+          type="button"
+          aria-label="Close card details"
+        >
+          Close
+        </button>
+      </div>
+      <div class="card-sheet__content" id="sheetContent"></div>
+    </section>
+
+    <script type="module" src="/scripts/app.js"></script>
+    <script>
+      if (["localhost", "127.0.0.1"].includes(window.location.hostname)) {
+        const events = new EventSource("/__dev/events");
+        events.addEventListener("reload", () => {
+          window.location.reload();
+        });
+      }
+    </script>
+  </body>
+</html>
