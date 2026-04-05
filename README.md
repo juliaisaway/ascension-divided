@@ -1,2 +1,2 @@
 # ascension-divided
-A fanmade Ascension: Deckbuilding Game expansion
+A fan-made Ascension: Deckbuilding Game expansion.
