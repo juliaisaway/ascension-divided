@@ -1,0 +1,1216 @@
+{
+  "generatedAt": "2026-04-05T17:30:45.452Z",
+  "summary": {
+    "total": 51,
+    "byFaction": {
+      "enlightened": 10,
+      "lifebound": 10,
+      "mechana": 10,
+      "void": 10,
+      "neutral": 1,
+      "monster": 10
+    },
+    "byType": {
+      "hero": 29,
+      "construct": 12,
+      "monster": 10
+    }
+  },
+  "cards": [
+    {
+      "id": "disciple-of-stillness",
+      "slug": "disciple-of-stillness",
+      "name": "Disciple of Stillness",
+      "faction": "enlightened",
+      "factionLabel": "Enlightened",
+      "factionColor": "#4f8df7",
+      "folder": "enlightened",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 1,
+      "costLabel": "Runes",
+      "honor": 1,
+      "copies": 3,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "Draw a card. Shuffle your discard pile into your deck.",
+      "rawMarkdown": "# Disciple of Stillness\r\n\r\nDraw a card. Shuffle your discard pile into your deck.",
+      "sourcePath": "data/cards/enlightened/Disciple of Stillness.md"
+    },
+    {
+      "id": "curator-of-forgotten-truths",
+      "slug": "curator-of-forgotten-truths",
+      "name": "Curator of Forgotten Truths",
+      "faction": "enlightened",
+      "factionLabel": "Enlightened",
+      "factionColor": "#4f8df7",
+      "folder": "enlightened",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 3,
+      "costLabel": "Runes",
+      "honor": 1,
+      "copies": 2,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "Put a card in your discard pile into your hand. Shuffle your dicard pile into your deck.",
+      "rawMarkdown": "# Curator of Forgotten Truths\r\n\r\nPut a card in your discard pile into your hand. Shuffle your dicard pile into your deck.",
+      "sourcePath": "data/cards/enlightened/Curator of Forgotten Truths.md"
+    },
+    {
+      "id": "silent-path-adept",
+      "slug": "silent-path-adept",
+      "name": "Silent Path Adept",
+      "faction": "enlightened",
+      "factionLabel": "Enlightened",
+      "factionColor": "#4f8df7",
+      "folder": "enlightened",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 3,
+      "costLabel": "Runes",
+      "honor": 1,
+      "copies": 3,
+      "keywords": [
+        "serenity"
+      ],
+      "keywordDetails": [
+        {
+          "keyword": "serenity",
+          "reminderText": "Gain this effect if there are no cards in your discard pile."
+        }
+      ],
+      "rulesText": "Banish a Hero in your hand or discard pile. If you do, acquire a Mystic or Heavy Infantry without paying its cost. **Serenity:** Add it to your hand.",
+      "rawMarkdown": "# Silent Path Adept\r\n\r\nBanish a Hero in your hand or discard pile. If you do, acquire a Mystic or Heavy Infantry without paying its cost. **Serenity:** Add it to your hand.",
+      "sourcePath": "data/cards/enlightened/Silent Path Adept.md"
+    },
+    {
+      "id": "keeper-of-the-inner-vault",
+      "slug": "keeper-of-the-inner-vault",
+      "name": "Keeper of the Inner Vault",
+      "faction": "enlightened",
+      "factionLabel": "Enlightened",
+      "factionColor": "#4f8df7",
+      "folder": "enlightened",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 4,
+      "costLabel": "Runes",
+      "honor": 1,
+      "copies": 3,
+      "keywords": [
+        "serenity"
+      ],
+      "keywordDetails": [
+        {
+          "keyword": "serenity",
+          "reminderText": "Gain this effect if there are no cards in your discard pile."
+        }
+      ],
+      "rulesText": "Defeat a Monster with cost 4 {P} or less without paying its cost. **Serenity:** Defeat any Monster instead.",
+      "rawMarkdown": "# Keeper of the Inner Vault\r\n\r\nDefeat a Monster with cost 4 {P} or less without paying its cost. **Serenity:** Defeat any Monster instead.",
+      "sourcePath": "data/cards/enlightened/Keeper of the Inner Vault.md"
+    },
+    {
+      "id": "temple-archivist",
+      "slug": "temple-archivist",
+      "name": "Temple Archivist",
+      "faction": "enlightened",
+      "factionLabel": "Enlightened",
+      "factionColor": "#4f8df7",
+      "folder": "enlightened",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 4,
+      "costLabel": "Runes",
+      "honor": 2,
+      "copies": 2,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "Shuffle your discard pile into your deck, then draw two cards.",
+      "rawMarkdown": "# Temple Archivist\r\n\r\nShuffle your discard pile into your deck, then draw two cards.",
+      "sourcePath": "data/cards/enlightened/Temple Archivist.md"
+    },
+    {
+      "id": "monastic-scribe",
+      "slug": "monastic-scribe",
+      "name": "Monastic Scribe",
+      "faction": "enlightened",
+      "factionLabel": "Enlightened",
+      "factionColor": "#4f8df7",
+      "folder": "enlightened",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 5,
+      "costLabel": "Runes",
+      "honor": 2,
+      "copies": 2,
+      "keywords": [
+        "serenity"
+      ],
+      "keywordDetails": [
+        {
+          "keyword": "serenity",
+          "reminderText": "Gain this effect if there are no cards in your discard pile."
+        }
+      ],
+      "rulesText": "Acquire a card with cost 5 {R} or less without paying its cost. **Serenity:** Add it to your hand.",
+      "rawMarkdown": "# Monastic Scribe\r\n\r\nAcquire a card with cost 5 {R} or less without paying its cost. **Serenity:** Add it to your hand.",
+      "sourcePath": "data/cards/enlightened/Monastic Scribe.md"
+    },
+    {
+      "id": "templar-of-ancient-knowledge",
+      "slug": "templar-of-ancient-knowledge",
+      "name": "Templar of Ancient Knowledge",
+      "faction": "enlightened",
+      "factionLabel": "Enlightened",
+      "factionColor": "#4f8df7",
+      "folder": "enlightened",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 5,
+      "costLabel": "Runes",
+      "honor": 2,
+      "copies": 2,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "Draw a card. You may banish a card in the center row. If it is a Monster, defeat it without paying its cost.",
+      "rawMarkdown": "# Templar of Ancient Knowledge\r\n\r\nDraw a card. You may banish a card in the center row. If it is a Monster, defeat it without paying its cost.",
+      "sourcePath": "data/cards/enlightened/Templar of Ancient Knowledge.md"
+    },
+    {
+      "id": "twin-form-askara",
+      "slug": "twin-form-askara",
+      "name": "Twin-Form Askara",
+      "faction": "enlightened",
+      "factionLabel": "Enlightened",
+      "factionColor": "#4f8df7",
+      "folder": "enlightened",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 6,
+      "costLabel": "Runes",
+      "honor": 3,
+      "copies": 1,
+      "keywords": [
+        "serenity",
+        "recur"
+      ],
+      "keywordDetails": [
+        {
+          "keyword": "serenity",
+          "reminderText": "Gain this effect if there are no cards in your discard pile."
+        },
+        {
+          "keyword": "recur",
+          "reminderText": "Gain the effect listed above an additional time. You may only Recur once."
+        }
+      ],
+      "rulesText": "Copy the effect of a hero you played this turn or in the center row. **Serenity:** You may **Recur** this card.",
+      "rawMarkdown": "# Twin-Form Askara\r\n\r\nCopy the effect of a hero you played this turn or in the center row. **Serenity:** You may **Recur** this card.",
+      "sourcePath": "data/cards/enlightened/Twin-Form Askara.md"
+    },
+    {
+      "id": "parchment-of-the-soul",
+      "slug": "parchment-of-the-soul",
+      "name": "Parchment of the Soul",
+      "faction": "enlightened",
+      "factionLabel": "Enlightened",
+      "factionColor": "#4f8df7",
+      "folder": "enlightened",
+      "cardType": "construct",
+      "cardTypeLabel": "Construct",
+      "cost": 4,
+      "costLabel": "Runes",
+      "honor": 2,
+      "copies": 2,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "Every time you use a **Serenity** ability, you may draw 2 cards.",
+      "rawMarkdown": "# Parchment of the Soul\r\n\r\nEvery time you use a **Serenity** ability, you may draw 2 cards.",
+      "sourcePath": "data/cards/enlightened/Parchment of the Soul.md"
+    },
+    {
+      "id": "monastery-of-the-inner-eye",
+      "slug": "monastery-of-the-inner-eye",
+      "name": "Monastery of the Inner Eye",
+      "faction": "enlightened",
+      "factionLabel": "Enlightened",
+      "factionColor": "#4f8df7",
+      "folder": "enlightened",
+      "cardType": "construct",
+      "cardTypeLabel": "Construct",
+      "cost": 5,
+      "costLabel": "Runes",
+      "honor": 3,
+      "copies": 1,
+      "keywords": [
+        "serenity"
+      ],
+      "keywordDetails": [
+        {
+          "keyword": "serenity",
+          "reminderText": "Gain this effect if there are no cards in your discard pile."
+        }
+      ],
+      "rulesText": "Once per turn, you may banish a card in the center row. **Serenity:** You may acquire a card with cost 3 {R} or less without paying its cost and add it to your hand.",
+      "rawMarkdown": "# Monastery of the Inner Eye\r\n\r\nOnce per turn, you may banish a card in the center row. **Serenity:** You may acquire a card with cost 3 {R} or less without paying its cost and add it to your hand.",
+      "sourcePath": "data/cards/enlightened/Monastery of the Inner Eye.md"
+    },
+    {
+      "id": "initiate-of-cetra",
+      "slug": "initiate-of-cetra",
+      "name": "Initiate of Cetra",
+      "faction": "lifebound",
+      "factionLabel": "Lifebound",
+      "factionColor": "#58b66b",
+      "folder": "lifebound",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 1,
+      "costLabel": "Runes",
+      "honor": 1,
+      "copies": 3,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "Gain 2 {H}. You may put a Lifebound Hero from your discard pile on top of your deck.",
+      "rawMarkdown": "# Initiate of Cetra\r\n\r\nGain 2 {H}. You may put a Lifebound Hero from your discard pile on top of your deck.",
+      "sourcePath": "data/cards/lifebound/Initiate of Cetra.md"
+    },
+    {
+      "id": "clique-sprite",
+      "slug": "clique-sprite",
+      "name": "Clique Sprite",
+      "faction": "lifebound",
+      "factionLabel": "Lifebound",
+      "factionColor": "#58b66b",
+      "folder": "lifebound",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 4,
+      "costLabel": "Runes",
+      "honor": 1,
+      "copies": 2,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "Gain 4 {H}. You may put up to two Lifebound Heroes from your discard pile on top of your deck.",
+      "rawMarkdown": "# Clique Sprite\r\n\r\nGain 4 {H}. You may put up to two Lifebound Heroes from your discard pile on top of your deck.",
+      "sourcePath": "data/cards/lifebound/Clique Sprite.md"
+    },
+    {
+      "id": "nighfall-shaman",
+      "slug": "nighfall-shaman",
+      "name": "Nighfall Shaman",
+      "faction": "lifebound",
+      "factionLabel": "Lifebound",
+      "factionColor": "#58b66b",
+      "folder": "lifebound",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 4,
+      "costLabel": "Runes",
+      "honor": 2,
+      "copies": 2,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "Gain 2 {R}. Reveal the top card of your deck and put it into your hand. Gain Honor equal to its Rune value.",
+      "rawMarkdown": "# Nighfall Shaman\r\n\r\nGain 2 {R}. Reveal the top card of your deck and put it into your hand. Gain Honor equal to its Rune value.",
+      "sourcePath": "data/cards/lifebound/Nightfall Shaman.md"
+    },
+    {
+      "id": "rootbound-witch",
+      "slug": "rootbound-witch",
+      "name": "Rootbound Witch",
+      "faction": "lifebound",
+      "factionLabel": "Lifebound",
+      "factionColor": "#58b66b",
+      "folder": "lifebound",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 4,
+      "costLabel": "Runes",
+      "honor": 1,
+      "copies": 2,
+      "keywords": [
+        "honorable"
+      ],
+      "keywordDetails": [
+        {
+          "keyword": "honorable",
+          "reminderText": "Gain the effect if you have gained the listed amount of Honor this turn."
+        }
+      ],
+      "rulesText": "Gain 2 {R}. **Honorable 3**: The next time you acquire a Hero this turn, you may put it on top of your deck.",
+      "rawMarkdown": "# Rootbound Witch\r\n\r\nGain 2 {R}. **Honorable 3**: The next time you acquire a Hero this turn, you may put it on top of your deck.",
+      "sourcePath": "data/cards/lifebound/Rootbound Witch.md"
+    },
+    {
+      "id": "verdant-ritualist",
+      "slug": "verdant-ritualist",
+      "name": "Verdant Ritualist",
+      "faction": "lifebound",
+      "factionLabel": "Lifebound",
+      "factionColor": "#58b66b",
+      "folder": "lifebound",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 4,
+      "costLabel": "Runes",
+      "honor": 1,
+      "copies": 3,
+      "keywords": [
+        "honorable"
+      ],
+      "keywordDetails": [
+        {
+          "keyword": "honorable",
+          "reminderText": "Gain the effect if you have gained the listed amount of Honor this turn."
+        }
+      ],
+      "rulesText": "Gain 3 {H}. **Honorable 5**: Draw a card.",
+      "rawMarkdown": "# Verdant Ritualist\r\n\r\nGain 3 {H}. **Honorable 5**: Draw a card.",
+      "sourcePath": "data/cards/lifebound/Verdant Ritualist.md"
+    },
+    {
+      "id": "moonbound-alpha",
+      "slug": "moonbound-alpha",
+      "name": "Moonbound Alpha",
+      "faction": "lifebound",
+      "factionLabel": "Lifebound",
+      "factionColor": "#58b66b",
+      "folder": "lifebound",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 6,
+      "costLabel": "Runes",
+      "honor": 3,
+      "copies": 2,
+      "keywords": [
+        "honorable"
+      ],
+      "keywordDetails": [
+        {
+          "keyword": "honorable",
+          "reminderText": "Gain the effect if you have gained the listed amount of Honor this turn."
+        }
+      ],
+      "rulesText": "Gain 2 {P}. **Honorable 2:** Once this turn, you may pay up to 3 {P} to gain that much Honor.",
+      "rawMarkdown": "# Moonbound Alpha\r\n\r\nGain 2 {P}. **Honorable 2:** Once this turn, you may pay up to 3 {P} to gain that much Honor.",
+      "sourcePath": "data/cards/lifebound/Moonbound Alpha.md"
+    },
+    {
+      "id": "nairi-grove-guardian",
+      "slug": "nairi-grove-guardian",
+      "name": "Nairi, Grove Guardian",
+      "faction": "lifebound",
+      "factionLabel": "Lifebound",
+      "factionColor": "#58b66b",
+      "folder": "lifebound",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 7,
+      "costLabel": "Runes",
+      "honor": 3,
+      "copies": 1,
+      "keywords": [
+        "honorable",
+        "recur"
+      ],
+      "keywordDetails": [
+        {
+          "keyword": "honorable",
+          "reminderText": "Gain the effect if you have gained the listed amount of Honor this turn."
+        },
+        {
+          "keyword": "recur",
+          "reminderText": "Gain the effect listed above an additional time. You may only Recur once."
+        }
+      ],
+      "rulesText": "Acquire a Hero in the center row without paying its cost. Put it on top of your deck. **Honorable 6:** You may **Recur** this card.",
+      "rawMarkdown": "# Nairi, Grove Guardian\r\n\r\nAcquire a Hero in the center row without paying its cost. Put it on top of your deck. **Honorable 6:** You may **Recur** this card.",
+      "sourcePath": "data/cards/lifebound/Nairi Grove Guardian.md"
+    },
+    {
+      "id": "staff-of-verdant-renewal",
+      "slug": "staff-of-verdant-renewal",
+      "name": "Staff of Verdant Renewal",
+      "faction": "lifebound",
+      "factionLabel": "Lifebound",
+      "factionColor": "#58b66b",
+      "folder": "lifebound",
+      "cardType": "construct",
+      "cardTypeLabel": "Construct",
+      "cost": 4,
+      "costLabel": "Runes",
+      "honor": 2,
+      "copies": 2,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "Every time you use an **Honorable** ability, you may gain 2 Honor.",
+      "rawMarkdown": "# Staff of Verdant Renewal\r\n\r\nEvery time you use an **Honorable** ability, you may gain 2 Honor.",
+      "sourcePath": "data/cards/lifebound/Staff of Verdant Renewal.md"
+    },
+    {
+      "id": "living-root-network",
+      "slug": "living-root-network",
+      "name": "Living Root Network",
+      "faction": "lifebound",
+      "factionLabel": "Lifebound",
+      "factionColor": "#58b66b",
+      "folder": "lifebound",
+      "cardType": "construct",
+      "cardTypeLabel": "Construct",
+      "cost": 5,
+      "costLabel": "Runes",
+      "honor": 2,
+      "copies": 2,
+      "keywords": [
+        "honorable"
+      ],
+      "keywordDetails": [
+        {
+          "keyword": "honorable",
+          "reminderText": "Gain the effect if you have gained the listed amount of Honor this turn."
+        }
+      ],
+      "rulesText": "**Honorable 2**: Once per turn, gain 1 {P}.",
+      "rawMarkdown": "# Living Root Network\r\n\r\n**Honorable 2**: Once per turn, gain 1 {P}.",
+      "sourcePath": "data/cards/lifebound/Living Root Network.md"
+    },
+    {
+      "id": "heart-of-cetra",
+      "slug": "heart-of-cetra",
+      "name": "Heart of Cetra",
+      "faction": "lifebound",
+      "factionLabel": "Lifebound",
+      "factionColor": "#58b66b",
+      "folder": "lifebound",
+      "cardType": "construct",
+      "cardTypeLabel": "Construct",
+      "cost": 6,
+      "costLabel": "Runes",
+      "honor": 3,
+      "copies": 1,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "Once per turn, you may reveal the top card of your deck and put it into your hand. Gain Honor equal to its Honor value.",
+      "rawMarkdown": "# Heart of Cetra\r\n\r\nOnce per turn, you may reveal the top card of your deck and put it into your hand. Gain Honor equal to its Honor value.",
+      "sourcePath": "data/cards/lifebound/Heart of Cetra.md"
+    },
+    {
+      "id": "iron-initiate-monk",
+      "slug": "iron-initiate-monk",
+      "name": "Iron Initiate Monk",
+      "faction": "mechana",
+      "factionLabel": "Mechana",
+      "factionColor": "#8b5e3c",
+      "folder": "mechana",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 1,
+      "costLabel": "Runes",
+      "honor": 1,
+      "copies": 3,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "Gain 1 {R}. You may return a Mechana Construct from your discard pile to your hand.",
+      "rawMarkdown": "# Iron Initiate Monk\r\n\r\nGain 1 {R}. You may return a Mechana Construct from your discard pile to your hand.",
+      "sourcePath": "data/cards/mechana/Iron Initiate Monk.md"
+    },
+    {
+      "id": "assembly-monk",
+      "slug": "assembly-monk",
+      "name": "Assembly Monk",
+      "faction": "mechana",
+      "factionLabel": "Mechana",
+      "factionColor": "#8b5e3c",
+      "folder": "mechana",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 3,
+      "costLabel": "Runes",
+      "honor": 1,
+      "copies": 3,
+      "keywords": [
+        "recycle"
+      ],
+      "keywordDetails": [
+        {
+          "keyword": "recycle",
+          "reminderText": "Gain the effect if you destroy a Construct you control."
+        }
+      ],
+      "rulesText": "You may **Recycle** a Mechana Construct to draw a card. If you do, you pay 2 {R} less the next time you acquire a Construct this turn.",
+      "rawMarkdown": "# Assembly Monk\r\n\r\nYou may **Recycle** a Mechana Construct to draw a card. If you do, you pay 2 {R} less the next time you acquire a Construct this turn.",
+      "sourcePath": "data/cards/mechana/Assembly Monk.md"
+    },
+    {
+      "id": "ferrum-channeler",
+      "slug": "ferrum-channeler",
+      "name": "Ferrum Channeler",
+      "faction": "mechana",
+      "factionLabel": "Mechana",
+      "factionColor": "#8b5e3c",
+      "folder": "mechana",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 3,
+      "costLabel": "Runes",
+      "honor": 1,
+      "copies": 3,
+      "keywords": [
+        "recycle"
+      ],
+      "keywordDetails": [
+        {
+          "keyword": "recycle",
+          "reminderText": "Gain the effect if you destroy a Construct you control."
+        }
+      ],
+      "rulesText": "Gain 2 {P}. You may **Recycle** a Mechana Construct to draw a card.",
+      "rawMarkdown": "# Ferrum Channeler\r\n\r\nGain 2 {P}. You may **Recycle** a Mechana Construct to draw a card.",
+      "sourcePath": "data/cards/mechana/Ferrum Channeler.md"
+    },
+    {
+      "id": "gearsmith-adept",
+      "slug": "gearsmith-adept",
+      "name": "Gearsmith Adept",
+      "faction": "mechana",
+      "factionLabel": "Mechana",
+      "factionColor": "#8b5e3c",
+      "folder": "mechana",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 5,
+      "costLabel": "Runes",
+      "honor": 2,
+      "copies": 2,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "Gain 2 {R}. You may return up to two Mechana Construct from your discard pile to your hand.",
+      "rawMarkdown": "# Gearsmith Adept\r\n\r\nGain 2 {R}. You may return up to two Mechana Construct from your discard pile to your hand.",
+      "sourcePath": "data/cards/mechana/Gearsmith Adept.md"
+    },
+    {
+      "id": "emma-ironheart-grand-artificer",
+      "slug": "emma-ironheart-grand-artificer",
+      "name": "Emma Ironheart, Grand Artificer",
+      "faction": "mechana",
+      "factionLabel": "Mechana",
+      "factionColor": "#8b5e3c",
+      "folder": "mechana",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 7,
+      "costLabel": "Runes",
+      "honor": 3,
+      "copies": 1,
+      "keywords": [
+        "recycle",
+        "recur"
+      ],
+      "keywordDetails": [
+        {
+          "keyword": "recycle",
+          "reminderText": "Gain the effect if you destroy a Construct you control."
+        },
+        {
+          "keyword": "recur",
+          "reminderText": "Gain the effect listed above an additional time. You may only Recur once."
+        }
+      ],
+      "rulesText": "Gain 3 {R}. You may return a Mechana Construct from from your discard pile to your hand. You may **Recycle** a Mechana Construct to **Recur**.",
+      "rawMarkdown": "# Emma Ironheart, Grand Artificer\r\n\r\nGain 3 {R}. You may return a Mechana Construct from from your discard pile to your hand. You may **Recycle** a Mechana Construct to **Recur**.",
+      "sourcePath": "data/cards/mechana/Emma Ironheart Grand Artificer.md"
+    },
+    {
+      "id": "reclamation-matrix",
+      "slug": "reclamation-matrix",
+      "name": "Reclamation Matrix",
+      "faction": "mechana",
+      "factionLabel": "Mechana",
+      "factionColor": "#8b5e3c",
+      "folder": "mechana",
+      "cardType": "construct",
+      "cardTypeLabel": "Construct",
+      "cost": 3,
+      "costLabel": "Runes",
+      "honor": 3,
+      "copies": 3,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "When this enters play or its destroyed, gain 1 {R}.",
+      "rawMarkdown": "# Reclamation Matrix\r\n\r\nWhen this enters play or its destroyed, gain 1 {R}.",
+      "sourcePath": "data/cards/mechana/Reclamation Matrix.md"
+    },
+    {
+      "id": "iron-monastery-core",
+      "slug": "iron-monastery-core",
+      "name": "Iron Monastery Core",
+      "faction": "mechana",
+      "factionLabel": "Mechana",
+      "factionColor": "#8b5e3c",
+      "folder": "mechana",
+      "cardType": "construct",
+      "cardTypeLabel": "Construct",
+      "cost": 4,
+      "costLabel": "Runes",
+      "honor": 3,
+      "copies": 2,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "When this enters play or its destroyed, gain 1 {P}.",
+      "rawMarkdown": "# Iron Monastery Core\r\n\r\nWhen this enters play or its destroyed, gain 1 {P}.",
+      "sourcePath": "data/cards/mechana/Iron Monastery Core.md"
+    },
+    {
+      "id": "living-gear-nexus",
+      "slug": "living-gear-nexus",
+      "name": "Living Gear Nexus",
+      "faction": "mechana",
+      "factionLabel": "Mechana",
+      "factionColor": "#8b5e3c",
+      "folder": "mechana",
+      "cardType": "construct",
+      "cardTypeLabel": "Construct",
+      "cost": 4,
+      "costLabel": "Runes",
+      "honor": 4,
+      "copies": 2,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "Every time you use a **Recycle** ability, gain 1 {R}.",
+      "rawMarkdown": "# Living Gear Nexus\r\n\r\nEvery time you use a **Recycle** ability, gain 1 {R}.",
+      "sourcePath": "data/cards/mechana/Living Gear Nexus.md"
+    },
+    {
+      "id": "ferrum-thought-lattice",
+      "slug": "ferrum-thought-lattice",
+      "name": "Ferrum Thought Lattice",
+      "faction": "mechana",
+      "factionLabel": "Mechana",
+      "factionColor": "#8b5e3c",
+      "folder": "mechana",
+      "cardType": "construct",
+      "cardTypeLabel": "Construct",
+      "cost": 5,
+      "costLabel": "Runes",
+      "honor": 4,
+      "copies": 2,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "When this enters play or its destroyed, gain 1 {H}.",
+      "rawMarkdown": "# Ferrum Thought Lattice\r\n\r\nWhen this enters play or its destroyed, gain 1 {H}.",
+      "sourcePath": "data/cards/mechana/Ferrum Thought Lattice.md"
+    },
+    {
+      "id": "auto-assembly-engine",
+      "slug": "auto-assembly-engine",
+      "name": "Auto-Assembly Engine",
+      "faction": "mechana",
+      "factionLabel": "Mechana",
+      "factionColor": "#8b5e3c",
+      "folder": "mechana",
+      "cardType": "construct",
+      "cardTypeLabel": "Construct",
+      "cost": 8,
+      "costLabel": "Runes",
+      "honor": 6,
+      "copies": 1,
+      "keywords": [
+        "recycle"
+      ],
+      "keywordDetails": [
+        {
+          "keyword": "recycle",
+          "reminderText": "Gain the effect if you destroy a Construct you control."
+        }
+      ],
+      "rulesText": "Once per turn, you may **Recycle** a Mechana Construct to gain 2 {R}.",
+      "rawMarkdown": "# Auto-Assembly Engine\r\n\r\nOnce per turn, you may **Recycle** a Mechana Construct to gain 2 {R}.",
+      "sourcePath": "data/cards/mechana/Auto-Assembly Engine.md"
+    },
+    {
+      "id": "voidbound-acolyte",
+      "slug": "voidbound-acolyte",
+      "name": "Voidbound Acolyte",
+      "faction": "void",
+      "factionLabel": "Void",
+      "factionColor": "#7b4fd6",
+      "folder": "void",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 1,
+      "costLabel": "Runes",
+      "honor": 1,
+      "copies": 3,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "Gain 1 {P}. Reveal the top two cards of your deck and put it into your discard pile.",
+      "rawMarkdown": "# Voidbound Acolyte\r\n\r\nGain 1 {P}. Reveal the top two cards of your deck and put it into your discard pile.",
+      "sourcePath": "data/cards/void/Voidbound Acolyte.md"
+    },
+    {
+      "id": "arbiter-of-the-veil",
+      "slug": "arbiter-of-the-veil",
+      "name": "Arbiter of the Veil",
+      "faction": "void",
+      "factionLabel": "Void",
+      "factionColor": "#7b4fd6",
+      "folder": "void",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 3,
+      "costLabel": "Runes",
+      "honor": 1,
+      "copies": 3,
+      "keywords": [
+        "echo"
+      ],
+      "keywordDetails": [
+        {
+          "keyword": "echo",
+          "reminderText": "Gain this effect if there is a Void card in your discard pile."
+        }
+      ],
+      "rulesText": "Gain 2 {R}. You may banish a card in your hand or discard pile. **Echo:** You may banish an additional card.",
+      "rawMarkdown": "# Arbiter of the Veil\r\n\r\nGain 2 {R}. You may banish a card in your hand or discard pile. **Echo:** You may banish an additional card.",
+      "sourcePath": "data/cards/void/Arbiter of the Veil.md"
+    },
+    {
+      "id": "executioner-of-silence",
+      "slug": "executioner-of-silence",
+      "name": "Executioner of Silence",
+      "faction": "void",
+      "factionLabel": "Void",
+      "factionColor": "#7b4fd6",
+      "folder": "void",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 3,
+      "costLabel": "Runes",
+      "honor": 1,
+      "copies": 3,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "Gain 2 {P}. The next time you defeat a Monster in the center row this turn, you may banish a card in your hand or discard pile.",
+      "rawMarkdown": "# Executioner of Silence\r\n\r\nGain 2 {P}. The next time you defeat a Monster in the center row this turn, you may banish a card in your hand or discard pile.",
+      "sourcePath": "data/cards/void/Executioner of Silence.md"
+    },
+    {
+      "id": "black-watch-slayer",
+      "slug": "black-watch-slayer",
+      "name": "Black Watch Slayer",
+      "faction": "void",
+      "factionLabel": "Void",
+      "factionColor": "#7b4fd6",
+      "folder": "void",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 4,
+      "costLabel": "Runes",
+      "honor": 2,
+      "copies": 1,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "Gain 2 {P}. Reveal the top four cards of your deck and put it into your discard pile. Gain 1 {P} for each Void card discarded that way.",
+      "rawMarkdown": "# Black Watch Slayer\r\n\r\nGain 2 {P}. Reveal the top four cards of your deck and put it into your discard pile. Gain 1 {P} for each Void card discarded that way.",
+      "sourcePath": "data/cards/void/Black Watch Slayer.md"
+    },
+    {
+      "id": "voidbound-ritualist",
+      "slug": "voidbound-ritualist",
+      "name": "Voidbound Ritualist",
+      "faction": "void",
+      "factionLabel": "Void",
+      "factionColor": "#7b4fd6",
+      "folder": "void",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 4,
+      "costLabel": "Runes",
+      "honor": 2,
+      "copies": 1,
+      "keywords": [
+        "echo"
+      ],
+      "keywordDetails": [
+        {
+          "keyword": "echo",
+          "reminderText": "Gain this effect if there is a Void card in your discard pile."
+        }
+      ],
+      "rulesText": "Gain 1 {P}. **Echo:** Gain 2 {P}.",
+      "rawMarkdown": "# Voidbound Ritualist\r\n\r\nGain 1 {P}. **Echo:** Gain 2 {P}.",
+      "sourcePath": "data/cards/void/Voidbound Ritualist.md"
+    },
+    {
+      "id": "soul-banisher-adept",
+      "slug": "soul-banisher-adept",
+      "name": "Soul-Banisher Adept",
+      "faction": "void",
+      "factionLabel": "Void",
+      "factionColor": "#7b4fd6",
+      "folder": "void",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 5,
+      "costLabel": "Runes",
+      "honor": 2,
+      "copies": 2,
+      "keywords": [
+        "echo"
+      ],
+      "keywordDetails": [
+        {
+          "keyword": "echo",
+          "reminderText": "Gain this effect if there is a Void card in your discard pile."
+        }
+      ],
+      "rulesText": "Gain 2 {R}. You may discard a card to gain 2 {P} instead. **Echo:** Gain both effects.",
+      "rawMarkdown": "# Soul-Banisher Adept\r\n\r\nGain 2 {R}. You may discard a card to gain 2 {P} instead. **Echo:** Gain both effects.",
+      "sourcePath": "data/cards/void/Soul-Banisher Adept.md"
+    },
+    {
+      "id": "voidbound-transmuter",
+      "slug": "voidbound-transmuter",
+      "name": "Voidbound Transmuter",
+      "faction": "void",
+      "factionLabel": "Void",
+      "factionColor": "#7b4fd6",
+      "folder": "void",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 5,
+      "costLabel": "Runes",
+      "honor": 2,
+      "copies": 2,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "Gain 1 {R}. Discard a card. If you do, gain 2 additional {R}.",
+      "rawMarkdown": "# Voidbound Transmuter\r\n\r\nGain 1 {R}. Discard a card. If you do, gain 2 additional {R}.",
+      "sourcePath": "data/cards/void/Voidbound Transmuter.md"
+    },
+    {
+      "id": "emri-voidtouched-slayer",
+      "slug": "emri-voidtouched-slayer",
+      "name": "Emri, Voidtouched Slayer",
+      "faction": "void",
+      "factionLabel": "Void",
+      "factionColor": "#7b4fd6",
+      "folder": "void",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 6,
+      "costLabel": "Runes",
+      "honor": 3,
+      "copies": 1,
+      "keywords": [
+        "echo",
+        "recur"
+      ],
+      "keywordDetails": [
+        {
+          "keyword": "echo",
+          "reminderText": "Gain this effect if there is a Void card in your discard pile."
+        },
+        {
+          "keyword": "recur",
+          "reminderText": "Gain the effect listed above an additional time. You may only Recur once."
+        }
+      ],
+      "rulesText": "Gain 3 {P} and draw a card. **Echo:** You may **Recur** this card.",
+      "rawMarkdown": "# Emri, Voidtouched Slayer\r\n\r\nGain 3 {P} and draw a card. **Echo:** You may **Recur** this card.",
+      "sourcePath": "data/cards/void/Emri Voidtouched Slayer.md"
+    },
+    {
+      "id": "black-watch-arsenal",
+      "slug": "black-watch-arsenal",
+      "name": "Black Watch Arsenal",
+      "faction": "void",
+      "factionLabel": "Void",
+      "factionColor": "#7b4fd6",
+      "folder": "void",
+      "cardType": "construct",
+      "cardTypeLabel": "Construct",
+      "cost": 4,
+      "costLabel": "Runes",
+      "honor": 2,
+      "copies": 2,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "Every time you use an **Echo** ability, you may gain 2 {P}.",
+      "rawMarkdown": "# Black Watch Arsenal\r\n\r\nEvery time you use an **Echo** ability, you may gain 2 {P}.",
+      "sourcePath": "data/cards/void/Black Watch Arsenal.md"
+    },
+    {
+      "id": "altar-of-unmaking",
+      "slug": "altar-of-unmaking",
+      "name": "Altar of Unmaking",
+      "faction": "void",
+      "factionLabel": "Void",
+      "factionColor": "#7b4fd6",
+      "folder": "void",
+      "cardType": "construct",
+      "cardTypeLabel": "Construct",
+      "cost": 6,
+      "costLabel": "Runes",
+      "honor": 2,
+      "copies": 1,
+      "keywords": [
+        "echo"
+      ],
+      "keywordDetails": [
+        {
+          "keyword": "echo",
+          "reminderText": "Gain this effect if there is a Void card in your discard pile."
+        }
+      ],
+      "rulesText": "Once per turn, gain 1 {P}. **Echo:** Once per turn, you may banish a card in your hand or discard pile",
+      "rawMarkdown": "# Altar of Unmaking\r\n\r\nOnce per turn, gain 1 {P}. **Echo:** Once per turn, you may banish a card in your hand or discard pile",
+      "sourcePath": "data/cards/void/Altar of Unmaking.md"
+    },
+    {
+      "id": "devotees-of-vigil",
+      "slug": "devotees-of-vigil",
+      "name": "Devotees of Vigil",
+      "faction": "neutral",
+      "factionLabel": "Neutral",
+      "factionColor": "#ccc",
+      "folder": "neutral",
+      "cardType": "hero",
+      "cardTypeLabel": "Hero",
+      "cost": 5,
+      "costLabel": "Runes",
+      "honor": 3,
+      "copies": 2,
+      "keywords": [
+        "serenity",
+        "honorable",
+        "echo",
+        "recycle"
+      ],
+      "keywordDetails": [
+        {
+          "keyword": "serenity",
+          "reminderText": "Gain this effect if there are no cards in your discard pile."
+        },
+        {
+          "keyword": "honorable",
+          "reminderText": "Gain the effect if you have gained the listed amount of Honor this turn."
+        },
+        {
+          "keyword": "echo",
+          "reminderText": "Gain this effect if there is a Void card in your discard pile."
+        },
+        {
+          "keyword": "recycle",
+          "reminderText": "Gain the effect if you destroy a Construct you control."
+        }
+      ],
+      "rulesText": "Choose one:\r\n\r\n- **Serenity:** Draw two cards card.\r\n- **Honorable 2:** Gain 2 {R}.\r\n- **Echo:** Gain 2 {P}.\r\n- **Recycle:** a Mechana Construct to gain 2 {R}.",
+      "rawMarkdown": "# Devotees of Vigil\r\n\r\nChoose one:\r\n\r\n- **Serenity:** Draw two cards card.\r\n- **Honorable 2:** Gain 2 {R}.\r\n- **Echo:** Gain 2 {P}.\r\n- **Recycle:** a Mechana Construct to gain 2 {R}.",
+      "sourcePath": "data/cards/neutral/Devotees of Vigil.md"
+    },
+    {
+      "id": "wretched-devourer",
+      "slug": "wretched-devourer",
+      "name": "Wretched Devourer",
+      "faction": null,
+      "factionLabel": "Monster",
+      "factionColor": "#ef4444",
+      "folder": "monster",
+      "cardType": "monster",
+      "cardTypeLabel": "Monster",
+      "cost": 2,
+      "costLabel": "Power",
+      "honor": null,
+      "copies": 3,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "**Reward:** Gain 1 {H}. You may banish a card in your hand or discard pile.",
+      "rawMarkdown": "# Wretched Devourer\r\n\r\n**Reward:** Gain 1 {H}. You may banish a card in your hand or discard pile.",
+      "sourcePath": "data/cards/monster/Wretched Devourer.md"
+    },
+    {
+      "id": "cultbound-ravager",
+      "slug": "cultbound-ravager",
+      "name": "Cultbound Ravager",
+      "faction": null,
+      "factionLabel": "Monster",
+      "factionColor": "#ef4444",
+      "folder": "monster",
+      "cardType": "monster",
+      "cardTypeLabel": "Monster",
+      "cost": 3,
+      "costLabel": "Power",
+      "honor": null,
+      "copies": 3,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "**Reward:** Gain 2 {H}. You may shuffle your discard pile into your deck.",
+      "rawMarkdown": "# Cultbound Ravager\r\n\r\n**Reward:** Gain 2 {H}. You may shuffle your discard pile into your deck.",
+      "sourcePath": "data/cards/monster/Cultbound Ravager.md"
+    },
+    {
+      "id": "blight-touched-predator",
+      "slug": "blight-touched-predator",
+      "name": "Blight-Touched Predator",
+      "faction": null,
+      "factionLabel": "Monster",
+      "factionColor": "#ef4444",
+      "folder": "monster",
+      "cardType": "monster",
+      "cardTypeLabel": "Monster",
+      "cost": 4,
+      "costLabel": "Power",
+      "honor": null,
+      "copies": 2,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "**Reward:** Gain 3 {H}. You may put a Hero in your discard pile on top of your deck.",
+      "rawMarkdown": "# Blight-Touched Predator\r\n\r\n**Reward:** Gain 3 {H}. You may put a Hero in your discard pile on top of your deck.",
+      "sourcePath": "data/cards/monster/Blight-Touched Predator.md"
+    },
+    {
+      "id": "soulchain-parasite",
+      "slug": "soulchain-parasite",
+      "name": "Soulchain Parasite",
+      "faction": null,
+      "factionLabel": "Monster",
+      "factionColor": "#ef4444",
+      "folder": "monster",
+      "cardType": "monster",
+      "cardTypeLabel": "Monster",
+      "cost": 4,
+      "costLabel": "Power",
+      "honor": null,
+      "copies": 2,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "**Reward:** Gain 1 {H}. Draw two cards.",
+      "rawMarkdown": "# Soulchain Parasite\r\n\r\n**Reward:** Gain 1 {H}. Draw two cards.",
+      "sourcePath": "data/cards/monster/Soulchain Paraside.md"
+    },
+    {
+      "id": "carrion-herald",
+      "slug": "carrion-herald",
+      "name": "Carrion Herald",
+      "faction": null,
+      "factionLabel": "Monster",
+      "factionColor": "#ef4444",
+      "folder": "monster",
+      "cardType": "monster",
+      "cardTypeLabel": "Monster",
+      "cost": 5,
+      "costLabel": "Power",
+      "honor": null,
+      "copies": 2,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "**Reward:** Gain 3 {H}. You may Recycle a Construct to gain 3 additional {H}.",
+      "rawMarkdown": "# Carrion Herald\r\n\r\n**Reward:** Gain 3 {H}. You may Recycle a Construct to gain 3 additional {H}.",
+      "sourcePath": "data/cards/monster/Carrion Herald.md"
+    },
+    {
+      "id": "rusted-abomination",
+      "slug": "rusted-abomination",
+      "name": "Rusted Abomination",
+      "faction": null,
+      "factionLabel": "Monster",
+      "factionColor": "#ef4444",
+      "folder": "monster",
+      "cardType": "monster",
+      "cardTypeLabel": "Monster",
+      "cost": 5,
+      "costLabel": "Power",
+      "honor": null,
+      "copies": 3,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "**Reward:** Gain 4 {H}. Each opponent must destroy a Construct they control.",
+      "rawMarkdown": "# Rusted Abomination\r\n\r\n**Reward:** Gain 4 {H}. Each opponent must destroy a Construct they control.",
+      "sourcePath": "data/cards/monster/Rusted Abomination.md"
+    },
+    {
+      "id": "enginebreaker-colossus",
+      "slug": "enginebreaker-colossus",
+      "name": "Enginebreaker Colossus",
+      "faction": null,
+      "factionLabel": "Monster",
+      "factionColor": "#ef4444",
+      "folder": "monster",
+      "cardType": "monster",
+      "cardTypeLabel": "Monster",
+      "cost": 6,
+      "costLabel": "Power",
+      "honor": null,
+      "copies": 2,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "**Reward:** Gain 5 {H}. Each opponent destroys all Constructs they control.",
+      "rawMarkdown": "# Enginebreaker Colossus\r\n\r\n**Reward:** Gain 5 {H}. Each opponent destroys all Constructs they control.",
+      "sourcePath": "data/cards/monster/Enginebreaker Colossus.md"
+    },
+    {
+      "id": "mindshatter-fiend",
+      "slug": "mindshatter-fiend",
+      "name": "Mindshatter Fiend",
+      "faction": null,
+      "factionLabel": "Monster",
+      "factionColor": "#ef4444",
+      "folder": "monster",
+      "cardType": "monster",
+      "cardTypeLabel": "Monster",
+      "cost": 6,
+      "costLabel": "Power",
+      "honor": null,
+      "copies": 2,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "**Reward:** Gain 3 {H}. Choose one: Draw a card. Banish two cards from your hand or Discard Pile. Return a Mechana Construct from your discard pile to your hand.",
+      "rawMarkdown": "# Mindshatter Fiend\r\n\r\n**Reward:** Gain 3 {H}. Choose one: Draw a card. Banish two cards from your hand or Discard Pile. Return a Mechana Construct from your discard pile to your hand.",
+      "sourcePath": "data/cards/monster/Mindshatter Fiend.md"
+    },
+    {
+      "id": "desecrator-of-roots",
+      "slug": "desecrator-of-roots",
+      "name": "Desecrator of Roots",
+      "faction": null,
+      "factionLabel": "Monster",
+      "factionColor": "#ef4444",
+      "folder": "monster",
+      "cardType": "monster",
+      "cardTypeLabel": "Monster",
+      "cost": 7,
+      "costLabel": "Power",
+      "honor": null,
+      "copies": 1,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "**Reward:** Gain 8 {H}.",
+      "rawMarkdown": "# Desecrator of Roots\r\n\r\n**Reward:** Gain 8 {H}.",
+      "sourcePath": "data/cards/monster/Desecrator of Roots.md"
+    },
+    {
+      "id": "avatar-of-deofol",
+      "slug": "avatar-of-deofol",
+      "name": "Avatar of Deofol",
+      "faction": null,
+      "factionLabel": "Monster",
+      "factionColor": "#ef4444",
+      "folder": "monster",
+      "cardType": "monster",
+      "cardTypeLabel": "Monster",
+      "cost": 8,
+      "costLabel": "Power",
+      "honor": null,
+      "copies": 1,
+      "keywords": [],
+      "keywordDetails": [],
+      "rulesText": "**Reward:** Gain 5 {H}. Banish the top five cards of the center deck. You may acquire or defeat a card banished this way without paying its cost.",
+      "rawMarkdown": "# Avatar of Deofol\r\n\r\n**Reward:** Gain 5 {H}. Banish the top five cards of the center deck. You may acquire or defeat a card banished this way without paying its cost.",
+      "sourcePath": "data/cards/monster/Avatar of Deofol.md"
+    }
+  ]
+}

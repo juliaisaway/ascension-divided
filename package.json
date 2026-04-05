@@ -1,0 +1,16 @@
+{
+  "name": "ascension-divided",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:data": "node scripts/build-data.mjs",
+    "build:styles": "sass public/styles/main.scss public/styles/main.css",
+    "build": "npm run build:data && npm run build:styles",
+    "serve": "node scripts/dev.mjs --serve-only",
+    "dev": "node scripts/dev.mjs"
+  },
+  "devDependencies": {
+    "sass": "^1.93.2"
+  }
+}
