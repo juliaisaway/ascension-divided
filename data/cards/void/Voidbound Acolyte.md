@@ -8,4 +8,4 @@ copies: 3
 
 # Voidbound Acolyte
 
-Gain 1 {P}. Reveal the top two cards of your deck and put it into your discard pile.
+Gain 1 {P}. Reveal the top two cards of your deck and put them into your discard pile.

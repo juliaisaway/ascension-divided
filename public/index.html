@@ -107,13 +107,6 @@
     </section>
 
     <script type="module" src="/scripts/app.js"></script>
-    <script>
-      if (["localhost", "127.0.0.1"].includes(window.location.hostname)) {
-        const events = new EventSource("/__dev/events");
-        events.addEventListener("reload", () => {
-          window.location.reload();
-        });
-      }
-    </script>
   </body>
 </html>
+

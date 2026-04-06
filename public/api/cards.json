@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-04-05T17:30:45.452Z",
+  "generatedAt": "2026-04-06T01:14:13.260Z",
   "summary": {
     "total": 51,
     "byFaction": {
@@ -53,8 +53,8 @@
       "copies": 2,
       "keywords": [],
       "keywordDetails": [],
-      "rulesText": "Put a card in your discard pile into your hand. Shuffle your dicard pile into your deck.",
-      "rawMarkdown": "# Curator of Forgotten Truths\r\n\r\nPut a card in your discard pile into your hand. Shuffle your dicard pile into your deck.",
+      "rulesText": "Put a card in your discard pile into your hand. Shuffle your discard pile into your deck.",
+      "rawMarkdown": "# Curator of Forgotten Truths\r\n\r\nPut a card in your discard pile into your hand. Shuffle your discard pile into your deck.",
       "sourcePath": "data/cards/enlightened/Curator of Forgotten Truths.md"
     },
     {
@@ -298,9 +298,9 @@
       "sourcePath": "data/cards/lifebound/Clique Sprite.md"
     },
     {
-      "id": "nighfall-shaman",
-      "slug": "nighfall-shaman",
-      "name": "Nighfall Shaman",
+      "id": "nightfall-shaman",
+      "slug": "nightfall-shaman",
+      "name": "Nightfall Shaman",
       "faction": "lifebound",
       "factionLabel": "Lifebound",
       "factionColor": "#58b66b",
@@ -314,7 +314,7 @@
       "keywords": [],
       "keywordDetails": [],
       "rulesText": "Gain 2 {R}. Reveal the top card of your deck and put it into your hand. Gain Honor equal to its Rune value.",
-      "rawMarkdown": "# Nighfall Shaman\r\n\r\nGain 2 {R}. Reveal the top card of your deck and put it into your hand. Gain Honor equal to its Rune value.",
+      "rawMarkdown": "# Nightfall Shaman\r\n\r\nGain 2 {R}. Reveal the top card of your deck and put it into your hand. Gain Honor equal to its Rune value.",
       "sourcePath": "data/cards/lifebound/Nightfall Shaman.md"
     },
     {
@@ -587,8 +587,8 @@
       "copies": 2,
       "keywords": [],
       "keywordDetails": [],
-      "rulesText": "Gain 2 {R}. You may return up to two Mechana Construct from your discard pile to your hand.",
-      "rawMarkdown": "# Gearsmith Adept\r\n\r\nGain 2 {R}. You may return up to two Mechana Construct from your discard pile to your hand.",
+      "rulesText": "Gain 2 {R}. You may return up to two Mechana Constructs from your discard pile to your hand.",
+      "rawMarkdown": "# Gearsmith Adept\r\n\r\nGain 2 {R}. You may return up to two Mechana Constructs from your discard pile to your hand.",
       "sourcePath": "data/cards/mechana/Gearsmith Adept.md"
     },
     {
@@ -619,8 +619,8 @@
           "reminderText": "Gain the effect listed above an additional time. You may only Recur once."
         }
       ],
-      "rulesText": "Gain 3 {R}. You may return a Mechana Construct from from your discard pile to your hand. You may **Recycle** a Mechana Construct to **Recur**.",
-      "rawMarkdown": "# Emma Ironheart, Grand Artificer\r\n\r\nGain 3 {R}. You may return a Mechana Construct from from your discard pile to your hand. You may **Recycle** a Mechana Construct to **Recur**.",
+      "rulesText": "Gain 3 {R}. You may return a Mechana Construct from your discard pile to your hand. You may **Recycle** a Mechana Construct to **Recur** this card.",
+      "rawMarkdown": "# Emma Ironheart, Grand Artificer\r\n\r\nGain 3 {R}. You may return a Mechana Construct from your discard pile to your hand. You may **Recycle** a Mechana Construct to **Recur** this card.",
       "sourcePath": "data/cards/mechana/Emma Ironheart Grand Artificer.md"
     },
     {
@@ -684,9 +684,9 @@
       "sourcePath": "data/cards/mechana/Living Gear Nexus.md"
     },
     {
-      "id": "ferrum-thought-lattice",
-      "slug": "ferrum-thought-lattice",
-      "name": "Ferrum Thought Lattice",
+      "id": "recursive-foundry",
+      "slug": "recursive-foundry",
+      "name": "Recursive Foundry",
       "faction": "mechana",
       "factionLabel": "Mechana",
       "factionColor": "#8b5e3c",
@@ -700,8 +700,8 @@
       "keywords": [],
       "keywordDetails": [],
       "rulesText": "When this enters play or its destroyed, gain 1 {H}.",
-      "rawMarkdown": "# Ferrum Thought Lattice\r\n\r\nWhen this enters play or its destroyed, gain 1 {H}.",
-      "sourcePath": "data/cards/mechana/Ferrum Thought Lattice.md"
+      "rawMarkdown": "# Recursive Foundry\r\n\r\nWhen this enters play or its destroyed, gain 1 {H}.",
+      "sourcePath": "data/cards/mechana/Recursive Foundry.md"
     },
     {
       "id": "auto-assembly-engine",
@@ -746,8 +746,8 @@
       "copies": 3,
       "keywords": [],
       "keywordDetails": [],
-      "rulesText": "Gain 1 {P}. Reveal the top two cards of your deck and put it into your discard pile.",
-      "rawMarkdown": "# Voidbound Acolyte\r\n\r\nGain 1 {P}. Reveal the top two cards of your deck and put it into your discard pile.",
+      "rulesText": "Gain 1 {P}. Reveal the top two cards of your deck and put them into your discard pile.",
+      "rawMarkdown": "# Voidbound Acolyte\r\n\r\nGain 1 {P}. Reveal the top two cards of your deck and put them into your discard pile.",
       "sourcePath": "data/cards/void/Voidbound Acolyte.md"
     },
     {
@@ -813,8 +813,8 @@
       "copies": 1,
       "keywords": [],
       "keywordDetails": [],
-      "rulesText": "Gain 2 {P}. Reveal the top four cards of your deck and put it into your discard pile. Gain 1 {P} for each Void card discarded that way.",
-      "rawMarkdown": "# Black Watch Slayer\r\n\r\nGain 2 {P}. Reveal the top four cards of your deck and put it into your discard pile. Gain 1 {P} for each Void card discarded that way.",
+      "rulesText": "Gain 2 {P}. Reveal the top four cards of your deck and put them into your discard pile. Gain 1 {P} for each Void card discarded that way.",
+      "rawMarkdown": "# Black Watch Slayer\r\n\r\nGain 2 {P}. Reveal the top four cards of your deck and put them into your discard pile. Gain 1 {P} for each Void card discarded that way.",
       "sourcePath": "data/cards/void/Black Watch Slayer.md"
     },
     {
@@ -1008,8 +1008,8 @@
           "reminderText": "Gain the effect if you destroy a Construct you control."
         }
       ],
-      "rulesText": "Choose one:\r\n\r\n- **Serenity:** Draw two cards card.\r\n- **Honorable 2:** Gain 2 {R}.\r\n- **Echo:** Gain 2 {P}.\r\n- **Recycle:** a Mechana Construct to gain 2 {R}.",
-      "rawMarkdown": "# Devotees of Vigil\r\n\r\nChoose one:\r\n\r\n- **Serenity:** Draw two cards card.\r\n- **Honorable 2:** Gain 2 {R}.\r\n- **Echo:** Gain 2 {P}.\r\n- **Recycle:** a Mechana Construct to gain 2 {R}.",
+      "rulesText": "Choose one:\r\n\r\n- **Serenity:** Draw two cards.\r\n- **Honorable 2:** Gain 2 {R}.\r\n- **Echo:** Gain 2 {P}.\r\n- **Recycle** a Mechana Construct to gain 2 {R}.",
+      "rawMarkdown": "# Devotees of Vigil\r\n\r\nChoose one:\r\n\r\n- **Serenity:** Draw two cards.\r\n- **Honorable 2:** Gain 2 {R}.\r\n- **Echo:** Gain 2 {P}.\r\n- **Recycle** a Mechana Construct to gain 2 {R}.",
       "sourcePath": "data/cards/neutral/Devotees of Vigil.md"
     },
     {
@@ -1090,7 +1090,7 @@
       "keywordDetails": [],
       "rulesText": "**Reward:** Gain 1 {H}. Draw two cards.",
       "rawMarkdown": "# Soulchain Parasite\r\n\r\n**Reward:** Gain 1 {H}. Draw two cards.",
-      "sourcePath": "data/cards/monster/Soulchain Paraside.md"
+      "sourcePath": "data/cards/monster/Soulchain Parasite.md"
     },
     {
       "id": "carrion-herald",
@@ -1168,8 +1168,8 @@
       "copies": 2,
       "keywords": [],
       "keywordDetails": [],
-      "rulesText": "**Reward:** Gain 3 {H}. Choose one: Draw a card. Banish two cards from your hand or Discard Pile. Return a Mechana Construct from your discard pile to your hand.",
-      "rawMarkdown": "# Mindshatter Fiend\r\n\r\n**Reward:** Gain 3 {H}. Choose one: Draw a card. Banish two cards from your hand or Discard Pile. Return a Mechana Construct from your discard pile to your hand.",
+      "rulesText": "**Reward:** Gain 3 {H}. Choose one:\r\n\r\n- Draw a card.\r\n- Banish two cards from your hand or Discard Pile.\r\n- Return a Mechana Construct from your discard pile to your hand.",
+      "rawMarkdown": "# Mindshatter Fiend\r\n\r\n**Reward:** Gain 3 {H}. Choose one:\r\n\r\n- Draw a card.\r\n- Banish two cards from your hand or Discard Pile.\r\n- Return a Mechana Construct from your discard pile to your hand.",
       "sourcePath": "data/cards/monster/Mindshatter Fiend.md"
     },
     {

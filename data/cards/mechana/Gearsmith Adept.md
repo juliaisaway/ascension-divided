@@ -8,4 +8,4 @@ copies: 2
 
 # Gearsmith Adept
 
-Gain 2 {R}. You may return up to two Mechana Construct from your discard pile to your hand.
+Gain 2 {R}. You may return up to two Mechana Constructs from your discard pile to your hand.

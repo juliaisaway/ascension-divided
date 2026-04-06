@@ -269,13 +269,17 @@ code {
   justify-content: flex-start;
 }
 
+.detail-stats .detail-stats__cost {
+  display: none;
+}
+
 .detail-stats {
   list-style: none;
   padding: 0;
   margin: 24px 0;
   display: grid;
   gap: 12px;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
 }
 .detail-stats li {
   display: flex;
@@ -310,6 +314,16 @@ code {
 }
 .rules-text p + p {
   margin-top: 12px;
+}
+.rules-text ul {
+  margin: 12px 0 0;
+  padding-left: 1.3rem;
+}
+.rules-text li {
+  padding-left: 0.1rem;
+}
+.rules-text li + li {
+  margin-top: 8px;
 }
 .rules-text strong {
   font-weight: 700;
@@ -347,6 +361,17 @@ code {
   margin-bottom: 6px;
   font-weight: 700;
 }
+.reminder-item ul {
+  margin: 10px 0 0;
+  padding-left: 1.2rem;
+  color: var(--muted);
+}
+.reminder-item li {
+  padding-left: 0.1rem;
+}
+.reminder-item li + li {
+  margin-top: 6px;
+}
 
 .reminder-text p {
   margin: 0;
@@ -355,6 +380,17 @@ code {
 }
 .reminder-text p + p {
   margin-top: 8px;
+}
+.reminder-text ul {
+  margin: 10px 0 0;
+  padding-left: 1.2rem;
+  color: var(--muted);
+}
+.reminder-text li {
+  padding-left: 0.1rem;
+}
+.reminder-text li + li {
+  margin-top: 6px;
 }
 .reminder-text em {
   font-style: italic;
@@ -504,6 +540,7 @@ code {
     display: none;
   }
   .card-sheet .detail-stats__cost {
+    display: flex;
     border-color: color-mix(in srgb, var(--card-accent) 28%, rgba(62, 39, 35, 0.12));
     background: color-mix(in srgb, var(--card-accent) 10%, white);
   }

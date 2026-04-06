@@ -8,4 +8,4 @@ copies: 2
 
 # Curator of Forgotten Truths
 
-Put a card in your discard pile into your hand. Shuffle your dicard pile into your deck.
+Put a card in your discard pile into your hand. Shuffle your discard pile into your deck.

@@ -11,7 +11,7 @@ keyword: [serenity, **Honorable:**, echo, **Recycle:**]
 
 Choose one:
 
-- **Serenity:** Draw two cards card.
+- **Serenity:** Draw two cards.
 - **Honorable 2:** Gain 2 {R}.
 - **Echo:** Gain 2 {P}.
-- **Recycle:** a Mechana Construct to gain 2 {R}.
+- **Recycle** a Mechana Construct to gain 2 {R}.

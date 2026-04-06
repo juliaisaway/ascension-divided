@@ -6,6 +6,6 @@ honor: 4
 copies: 2
 ---
 
-# Ferrum Thought Lattice
+# Recursive Foundry
 
 When this enters play or its destroyed, gain 1 {H}.

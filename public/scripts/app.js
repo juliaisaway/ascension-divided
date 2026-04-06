@@ -74,7 +74,7 @@ function renderInlineSymbols(text) {
       return match;
     }
 
-    return `<span class="inline-symbol" role="img" aria-label="${symbol.label}"><img class="inline-symbol__image" src="${symbol.src}" alt="" aria-hidden="true" /></span>`;
+    return `<span class="inline-symbol" role="img" aria-label="${symbol.label}" title="${symbol.label}"><img class="inline-symbol__image" src="${symbol.src}" alt="" aria-hidden="true" /></span>`;
   });
 }
 
@@ -89,10 +89,59 @@ function renderInlineMarkdown(text) {
 }
 
 function formatRichText(text) {
-  return String(text)
-    .split(/\r?\n/)
-    .map((line) => `<p>${renderInlineMarkdown(line)}</p>`)
-    .join("");
+  const lines = String(text).split(/\r?\n/);
+  const blocks = [];
+  let paragraphLines = [];
+  let listItems = [];
+
+  const flushParagraph = () => {
+    if (!paragraphLines.length) {
+      return;
+    }
+
+    blocks.push(`<p>${renderInlineMarkdown(paragraphLines.join(" "))}</p>`);
+    paragraphLines = [];
+  };
+
+  const flushList = () => {
+    if (!listItems.length) {
+      return;
+    }
+
+    blocks.push(`<ul>${listItems.map((item) => `<li>${renderInlineMarkdown(item)}</li>`).join("")}</ul>`);
+    listItems = [];
+  };
+
+  for (const line of lines) {
+    const trimmed = line.trim();
+
+    if (!trimmed) {
+      flushParagraph();
+      flushList();
+      continue;
+    }
+
+    const listMatch = trimmed.match(/^[-*]\s+(.+)$/);
+
+    if (listMatch) {
+      flushParagraph();
+      listItems.push(listMatch[1]);
+      continue;
+    }
+
+    if (listItems.length && /^\s+/.test(line)) {
+      listItems[listItems.length - 1] = `${listItems[listItems.length - 1]} ${trimmed}`;
+      continue;
+    }
+
+    flushList();
+    paragraphLines.push(trimmed);
+  }
+
+  flushParagraph();
+  flushList();
+
+  return blocks.join("");
 }
 
 function formatCount(value, singular, plural) {
@@ -355,16 +404,10 @@ async function init() {
 
   renderStats(payload.summary);
 
-  const factions = [...new Set(payload.cards.map((card) => card.faction ?? "monster"))];
+  const factions = [...new Set(payload.cards.map((card) => card.faction).filter(Boolean))];
   const types = [...new Set(payload.cards.map((card) => card.cardType))];
 
-  fillSelect(elements.factionFilter, factions, (value) => {
-    if (value === "monster") {
-      return "Monster";
-    }
-
-    return sentenceCase(value);
-  });
+  fillSelect(elements.factionFilter, factions, sentenceCase);
   fillSelect(elements.typeFilter, types, sentenceCase);
 
   attachEvents();
@@ -380,6 +423,7 @@ init().catch((error) => {
   `;
   elements.sheetContent.innerHTML = elements.detailsPanel.innerHTML;
 });
+
 
 
 
